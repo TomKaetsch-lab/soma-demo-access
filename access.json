@@ -17,27 +17,12 @@
   ],
   "latest": "0.10.2",
   "next": {
-    "version": "0.10.3",
-    "percent": 25,
+    "version": "0.10.4",
+    "percent": 5,
     "teaser": {
-      "de": [
-        "Durchhalten-Modus mit Wellen und Rekord",
-        "Regie für Gloria",
-        "Bauchschnitt und Verbrennungen",
-        "Flüssigkeiten mit Dusche"
-      ],
-      "en": [
-        "Holdout mode with waves and records",
-        "Direct Gloria",
-        "Belly cut and burns",
-        "Liquids with shower"
-      ],
-      "ru": [
-        "режим «Продержаться» с волнами и рекордом",
-        "управление Глорией",
-        "разрез живота и ожоги",
-        "жидкости и душ"
-      ]
+      "de": [],
+      "en": [],
+      "ru": []
     }
   },
   "minimum": "0.10.1",
