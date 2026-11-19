@@ -31,7 +31,6 @@
     "de": {
       "title": "Neue Welten, Android, Controller und ein Crashtest-Labor",
       "notes": [
-        "Für 0,99 € gekauft? Melde dich mit dem Kaufbeleg per Discord-DM oder E-Mail (bodylabsoma@gmail.com) und du bekommst die 0.10.2 gratis.",
         "Neue Welten: Baustelle mit Rohbau und Gerüst (Stürze aus 3 und 6 m); in der 18+-Demo und Vollversion dazu Parkhaus, Wald mit Hochsitz und Löschteich und eine Straße mit Verkehr – die Autos bremsen für jeden auf der Fahrbahn und erfassen sie, wenn sie zu knapp davortritt",
         "Rave: eine Bühne mit Licht im Takt, Nebel, Publikum und Live-Kamera; sie tanzt dazu",
         "Battle Mode „Durchhalten“: Welle um Welle, jede schwerer, zwischen den Wellen eine von drei Verbesserungen; dazu ein Übungsplatz ohne Gegenfeuer",
@@ -54,13 +53,13 @@
         "Android (Beta): eigene App mit Bildschirm-Steuerung und dem neuen Grafikmodus „Super-Leistung“, der auch schwachen PCs hilft",
         "Felix hat jetzt die lebende Hautoberfläche, Fleischwunden und das Muskelspiel wie Gloria",
         "Fortschritt: Statistik deiner Sitzungen, Bild-Looks ab bestimmten Stufen (Sepia, Blaupause, Nachtsicht, Röntgenfilm, Wärmebild, Comic)",
-        "Stabilität: Glieder bleiben nach vielen Treffern nicht mehr im Boden stecken; Schutz gegen Hänger auf alter Grafik, schonenderer Wechsel des Grafikmodus; ein unterbrochener Rettungseinsatz oder eine Operation lässt sich nach einem Absturz fortsetzen"
+        "Stabilität: Glieder bleiben nach vielen Treffern nicht mehr im Boden stecken; Schutz gegen Hänger auf alter Grafik, schonenderer Wechsel des Grafikmodus; ein unterbrochener Rettungseinsatz oder eine Operation lässt sich nach einem Absturz fortsetzen",
+        "Straße: wähle Zebrastreifen oder Ampel – bei Rot halten die Autos an der Haltelinie, bei Grün für die Autos bremst keines früh (18+-Demo und Vollversion)"
       ]
     },
     "en": {
       "title": "New worlds, Android, controller and a crash-test lab",
       "notes": [
-        "Bought for €0.99? Send your receipt via Discord DM or email (bodylabsoma@gmail.com) and get 0.10.2 for free.",
         "New worlds: a building site with a concrete shell and scaffold (falls from 3 and 6 m); in the 18+ demo and the full version also a car park, a forest with a high seat and a pond, and a street with traffic – the cars brake for anyone on the road and hit her if she steps out too close",
         "Rave: a stage with lights on the beat, fog, a crowd and a live camera; she dances to it",
         "Battle Mode \"Survival\": wave after wave, each harder, one of three upgrades between waves; plus a practice range without return fire",
@@ -83,13 +82,13 @@
         "Android (beta): its own app with on-screen controls and the new graphics mode \"Super performance\", which helps weak PCs too",
         "Felix now has the living skin surface, flesh wounds and muscle play as Gloria has",
         "Progress: statistics of your sessions, picture looks from certain levels on (sepia, blueprint, night vision, X-ray film, thermal, comic)",
-        "Stability: limbs no longer get stuck in the floor after many hits; protection against hangs on old graphics, a gentler switch of the graphics mode; an interrupted rescue or operation can be resumed after a crash"
+        "Stability: limbs no longer get stuck in the floor after many hits; protection against hangs on old graphics, a gentler switch of the graphics mode; an interrupted rescue or operation can be resumed after a crash",
+        "Street: choose a zebra crossing or traffic lights – at red the cars stop at the line, at green for the cars nobody brakes early (18+ demo and full version)"
       ]
     },
     "ru": {
       "title": "Новые миры, Android, контроллер и краш-лаборатория",
       "notes": [
-        "Купили за 0,99 €? Пришлите чек в личные сообщения в Discord или на почту (bodylabsoma@gmail.com) и получите 0.10.2 бесплатно.",
         "Новые миры: стройка с бетонной коробкой и лесами (падения с 3 и 6 м); в демо 18+ и полной версии также парковка, лес с вышкой и прудом и улица с движением – машины тормозят перед каждым на дороге и сбивают её, если она выходит слишком близко",
         "Рейв: сцена со светом в такт, дымом, публикой и живой камерой; она танцует",
         "Battle Mode «Выживание»: волна за волной, каждая тяжелее, между волнами одно из трёх улучшений; плюс тренировочная площадка без ответного огня",
@@ -112,13 +111,9 @@
         "Android (бета): отдельное приложение с экранным управлением и новым графическим режимом «Супер-производительность», который помогает и слабым ПК",
         "У Феликса теперь живая поверхность кожи, раны и игра мышц, как у Глории",
         "Прогресс: статистика ваших сессий, стили изображения с определённых уровней (сепия, чертёж, ночное видение, рентгеновская плёнка, тепловизор, комикс)",
-        "Стабильность: конечности больше не застревают в полу после множества попаданий; защита от зависаний на старой графике, более мягкая смена графического режима; прерванный вызов или операцию можно продолжить после сбоя"
+        "Стабильность: конечности больше не застревают в полу после множества попаданий; защита от зависаний на старой графике, более мягкая смена графического режима; прерванный вызов или операцию можно продолжить после сбоя",
+        "Улица: выберите зебру или светофор – на красный машины стоят у стоп-линии, на зелёный для машин никто не тормозит заранее (демо 18+ и полная версия)"
       ]
-    },
-    "notice": {
-      "de": "Für 0,99 € gekauft? Melde dich mit dem Kaufbeleg per Discord-DM oder E-Mail (bodylabsoma@gmail.com) und du bekommst die 0.10.2 gratis.",
-      "en": "Bought for €0.99? Send your receipt via Discord DM or email (bodylabsoma@gmail.com) and get 0.10.2 for free.",
-      "ru": "Купили за 0,99 €? Пришлите чек в личные сообщения в Discord или на почту (bodylabsoma@gmail.com) и получите 0.10.2 бесплатно."
     }
   },
   "ultraUrl": "https://soma-bodylab.itch.io/soma/purchase?reward_id=27965",
