@@ -17,12 +17,27 @@
   ],
   "latest": "0.10.4",
   "next": {
-    "version": "0.10.4",
-    "percent": 5,
+    "version": "0.10.5",
+    "percent": 15,
     "teaser": {
-      "de": [],
-      "en": [],
-      "ru": []
+      "de": [
+        "Schnellerer Start unter Windows",
+        "Flüssigeres Dauerfeuer",
+        "„Drei Gegner“ im Battle Mode, überarbeitet",
+        "Fehlerbehebungen aus euren Berichten"
+      ],
+      "en": [
+        "Faster start on Windows",
+        "Smoother automatic fire",
+        "“Three opponents” in Battle Mode, reworked",
+        "Fixes from your reports"
+      ],
+      "ru": [
+        "Более быстрый запуск на Windows",
+        "Плавнее автоматический огонь",
+        "«Три противника» в Battle Mode, переработано",
+        "Исправления по вашим отчётам"
+      ]
     }
   },
   "minimum": "0.10.1",
