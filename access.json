@@ -46,7 +46,6 @@
     "de": {
       "title": "Großes Update: Fotorealismus, Realismus, Handys und weniger Ruckler",
       "notes": [
-        "Fotostudio-Licht, Trefferreaktionen, Scharfschützengewehr – und flüssiger auf Handys",
         "Neu: Linux Beta – die Demo als AppImage für 64-Bit-Linux, jugendfrei und 18+ (ungetestet: bitte jeden Fehler melden, gern mit Distribution und Grafikkarte)",
         "Battle Mode: die Einrichtung behält ihre Größe, der Übungsplatz hat ein eigenes Bild, „Zufällig“ auch für deine Waffe; „Lautlos überwältigt“ zählt nur stehend und erst, wenn die Gegner aus sind",
         "Tod und Wunden: auf den Ellbogen gestützt sackt sie im Tod sofort zusammen; Kopfschüsse je nach Waffe – 9 mm ein kleines Loch, die Schrotflinte aus der Nähe reißt den Kopf weit auf",
@@ -69,13 +68,13 @@
         "Anatomie: Organe, Gefäße und Muskeln zeigen die Durchblutung – blasser im Schock, nach dem Tod dunkel und bläulich; die Gefäße pulsieren im Takt des Herzens",
         "Regie: „Hinlegen“, „Umdrehen“ und Schleichen als Tempo",
         "Rettung: zwei neue Notfälle, „Verschluckt“ (Rückenschläge und Oberbauchkompressionen) und „Verbrühung“ (kühlen, dann abdecken); die Rettungsdecke liegt sichtbar auf ihr",
-        "Egoperspektive: eine blutende Wunde aus der Nähe spritzt auf die Kamera; im Pool watest du langsamer"
+        "Egoperspektive: eine blutende Wunde aus der Nähe spritzt auf die Kamera; im Pool watest du langsamer",
+        "Zwei neue Wochenziele: eine arterielle Blutung in unter einer Minute stillen, das Röntgen-Replay eines Autounfalls ansehen"
       ]
     },
     "en": {
       "title": "Big update: photorealism, realism, phones and less stutter",
       "notes": [
-        "Photo studio light, hit reactions, sniper rifle – and smoother on phones",
         "New: Linux Beta – the demo as an AppImage for 64-bit Linux, safe-for-work and 18+ (untested: please report every bug, ideally with your distribution and graphics card)",
         "Battle Mode: the setup keeps its size, the practice ground has its own picture, “Random” for your weapon too; “Silent takedown” counts only while she stands and once the opponents are out",
         "Death and wounds: propped on her elbow she collapses at once when she dies; head shots by weapon – a 9 mm makes a small hole, a shotgun from close tears the head wide open",
@@ -98,13 +97,13 @@
         "Anatomy: organs, vessels and muscles show their blood supply – paler in shock, dark and bluish after death; the vessels pulse with the heartbeat",
         "Director: “Lie down”, “Turn around” and sneaking as a pace",
         "Rescue: two new emergencies, “Choking” (back blows and abdominal thrusts) and “Scald” (cool, then cover); the rescue blanket now lies visibly on her",
-        "First person: a bleeding wound close by spatters the camera; in the pool you wade more slowly"
+        "First person: a bleeding wound close by spatters the camera; in the pool you wade more slowly",
+        "Two new weekly goals: stop an arterial bleed in under a minute, watch the X-ray replay of a car accident"
       ]
     },
     "ru": {
       "title": "Большое обновление: фотореализм, реализм, телефоны и меньше рывков",
       "notes": [
-        "Свет фотостудии, реакции на попадания, снайперская винтовка – и плавнее на телефонах",
         "Новое: Linux Beta – демо в виде AppImage для 64-битного Linux, безопасная и 18+ версии (не протестировано: пожалуйста, сообщай о каждой ошибке, лучше с дистрибутивом и видеокартой)",
         "Battle Mode: окно настройки сохраняет размер, у тренировочной площадки своя картинка, «Случайно» и для вашего оружия; «Тихо обезврежена» засчитывается только стоя и когда противники выбыли",
         "Смерть и раны: опираясь на локоть, она при смерти сразу оседает; выстрелы в голову по оружию – 9 мм оставляет маленькое отверстие, дробовик в упор широко разрывает голову",
@@ -127,13 +126,9 @@
         "Анатомия: органы, сосуды и мышцы показывают кровоснабжение – бледнее при шоке, после смерти тёмные и синеватые; сосуды пульсируют в такт сердцу",
         "Режиссура: «Лечь», «Развернуться» и крадущийся шаг как темп",
         "Спасение: два новых случая, «Подавилась» (удары по спине и толчки в живот) и «Ошпаривание» (охладить, затем закрыть); спасательное одеяло теперь видно на ней",
-        "От первого лица: кровоточащая рана вблизи брызгает на камеру; в бассейне идёшь медленнее"
+        "От первого лица: кровоточащая рана вблизи брызгает на камеру; в бассейне идёшь медленнее",
+        "Две новые цели недели: остановить артериальное кровотечение быстрее минуты, посмотреть рентген-повтор автоаварии"
       ]
-    },
-    "notice": {
-      "de": "Fotostudio-Licht, Trefferreaktionen, Scharfschützengewehr – und flüssiger auf Handys",
-      "en": "Photo studio light, hit reactions, sniper rifle – and smoother on phones",
-      "ru": "Свет фотостудии, реакции на попадания, снайперская винтовка – и плавнее на телефонах"
     }
   },
   "ultraUrl": "https://soma-bodylab.itch.io/soma/purchase?reward_id=27965",
