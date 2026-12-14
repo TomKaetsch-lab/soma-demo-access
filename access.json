@@ -20,9 +20,24 @@
     "version": "0.10.6",
     "percent": 5,
     "teaser": {
-      "de": [],
-      "en": [],
-      "ru": []
+      "de": [
+        "Ragdoll: kommt immer wieder hoch und geht im vollen Lauf getroffen zu Boden",
+        "Herzschuss und Darmverletzung mit eigenen Folgen",
+        "Battle Mode: Gegner suchen Deckung und humpeln verletzt",
+        "Handy: Treffer ohne Ruckler"
+      ],
+      "en": [
+        "Ragdoll: always gets back up and goes down when hit at full run",
+        "Heart and bowel wounds with their own consequences",
+        "Battle Mode: opponents take cover and limp when hurt",
+        "Phones: hits without stutter"
+      ],
+      "ru": [
+        "Рэгдолл: всегда встаёт и падает от попадания на полном бегу",
+        "Ранения сердца и кишечника со своими последствиями",
+        "Battle Mode: противники прячутся в укрытие и хромают от ран",
+        "Телефоны: попадания без подтормаживаний"
+      ]
     }
   },
   "minimum": "0.10.4",
