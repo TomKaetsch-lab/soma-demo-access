@@ -46,6 +46,7 @@
     "de": {
       "title": "Schaden bis in die Organe, eine Ragdoll, die die Welt spürt, eingefrorener Moment – und das Haus in ",
       "notes": [
+        "Neu: Kugeln bleiben stecken und treffen echte Organe, die Ragdoll spürt Kanten und Stufen, Pause mit Shift + T friert Schüsse ein, das Haus in echt. Android: alte App einmal deinstallieren.",
         "Google Play: SOMA BodyLab kommt bald in den Google Play Store – die Android-App von itch.io lädt beim Start und im Hauptmenü zum Test ein; bitte meldet euch an",
         "Handy-Oberfläche überarbeitet: Galaxy-Handys bekommen jetzt das Handy-Layout (sie meldeten sich wie ein PC); Bereiche, Werkzeuge und Befunde öffnen sich kleiner von unten und lassen mehr vom Bild frei, die Einstellungen als eigene Seite, Begrüßung und Beta-Hinweis kurz, keine Tour auf dem Handy",
         "Handy: alle Knöpfe, Regler, Schalter und Links in Fingergröße – auch Patientenmonitor, Foto-Leiste, Battle-Mode-Fenster und der Weg zurück aus der sauberen Ansicht; der Befund öffnet beim Treffer an der richtigen Stelle",
@@ -68,13 +69,13 @@
         "Darmvorfall im Stehen: mehrere kurze Schlingen springen als Bündel heraus und hängen bis zur Leiste, statt langsam als lange Stränge bis zum Boden zu laufen; die Laufschuhe schließen am Knöchel um das Bein, es steht keine Haut mehr neben dem Schaftrand",
         "Sitzt sie am Boden, liegen die ausgestreckten Beine auf – die Füße schweben nicht mehr; beim Krabbeln tragen die Knie",
         "Die Hand geht außen am Körper zur Wunde, nicht mehr durch Bauch oder Oberschenkel und nicht hinter dem Rücken herum; kommt sie nicht hin, nimmt sie die andere Hand oder lässt es",
-        "Ein gebrochenes Bein trägt nicht mehr: sie verlagert sich kurz auf das gesunde Bein und geht zu Boden; mit Schiene, einem Wadenbein- oder Fußbruch steht sie und hinkt je nach Schwere. Mit Schmerzen schont sie im Stehen das verletzte Bein und hält den verletzten Arm an sich",
-        "Ein Treffer im Gehen bremst sie nicht mehr auf der Stelle: sie fängt sich mit ein, zwei Schritten oder stolpert"
+        "Ein gebrochenes Bein trägt nicht mehr: sie verlagert sich kurz auf das gesunde Bein und geht zu Boden; mit Schiene, einem Wadenbein- oder Fußbruch steht sie und hinkt je nach Schwere. Mit Schmerzen schont sie im Stehen das verletzte Bein und hält den verletzten Arm an sich"
       ]
     },
     "en": {
       "title": "Damage down to the organs, a ragdoll that feels the world, the frozen moment – and a real house",
       "notes": [
+        "New: bullets lodge and hit real organs, the ragdoll feels edges and steps, Shift + T freezes shots mid-air, a real house. Android: uninstall the old app once first.",
         "Google Play: SOMA BodyLab is coming to the Google Play Store soon – the Android app from itch.io invites you to the test at the start and in the main menu; please sign up",
         "Phone layout reworked: Galaxy phones now get the phone layout (they reported themselves like a PC); areas, tools and findings open smaller from the bottom and leave more of the picture free, the settings as a page of their own, the welcome and the beta notice short, no tour on phones",
         "Phone: every button, slider, switch and link finger-sized – the patient monitor, the photo bar, the Battle Mode window and the way back from the clean view too; on a hit the findings open at the right place",
@@ -97,13 +98,13 @@
         "Bowel prolapse while standing: several short loops spring out as a bundle and hang down to the groin instead of slowly running to the floor as long strands; the running shoes close round the leg at the ankle, no skin shows beside the collar any more",
         "Sitting on the floor, her outstretched legs now rest on it – the feet no longer float; crawling, the knees carry her",
         "Her hand goes to a wound round the outside of the body, no longer through belly or thigh and not round behind her back; if she cannot reach it she uses the other hand or leaves it",
-        "A broken leg no longer carries her: she shifts onto the healthy leg for a moment and goes down; with a splint, or a broken fibula or foot, she stands and limps according to how bad it is. In pain she favours the hurt leg while standing and holds a hurt arm against her body",
-        "A hit while walking no longer stops her dead: she catches herself with a step or two, or stumbles"
+        "A broken leg no longer carries her: she shifts onto the healthy leg for a moment and goes down; with a splint, or a broken fibula or foot, she stands and limps according to how bad it is. In pain she favours the hurt leg while standing and holds a hurt arm against her body"
       ]
     },
     "ru": {
       "title": "Урон до самых органов, рэгдолл, который чувствует мир, застывший момент – и настоящий дом",
       "notes": [
+        "Новое: пули застревают и задевают настоящие органы, рэгдолл чувствует края и ступени, Shift + T замораживает выстрелы, настоящий дом. Android: сначала удалите старое приложение.",
         "Google Play: SOMA BodyLab скоро появится в Google Play – приложение для Android с itch.io приглашает на тест при запуске и в главном меню; пожалуйста, запишитесь",
         "Интерфейс для телефона переработан: телефоны Galaxy теперь получают телефонную раскладку (они представлялись как ПК); разделы, инструменты и находки открываются снизу компактнее и оставляют больше картинки, настройки – отдельной страницей, приветствие и бета-уведомление короче, без обучающего тура на телефоне",
         "Телефон: все кнопки, ползунки, переключатели и ссылки под палец – в том числе монитор пациента, фотопанель, окно Battle Mode и выход из чистого вида; при попадании находки открываются в нужном месте",
@@ -126,9 +127,13 @@
         "Выпадение кишечника стоя: несколько коротких петель выскакивают пучком и свисают до паха, а не медленно тянутся длинными жгутами до пола; кроссовки облегают ногу у лодыжки, кожа больше не выступает рядом с краем",
         "Когда она сидит на полу, вытянутые ноги лежат на нём – ступни больше не висят в воздухе; при ползании опора на колени",
         "Рука тянется к ране снаружи тела, а не сквозь живот или бедро и не за спиной; если не достаёт – берёт другой рукой или не тянется",
-        "Сломанная нога больше не держит: она на мгновение переносит вес на здоровую ногу и падает; с шиной либо при переломе малоберцовой кости или стопы стоит и хромает по тяжести травмы. При боли стоя бережёт раненую ногу и прижимает раненую руку к телу",
-        "Попадание на ходу больше не останавливает её на месте: она делает шаг-два, чтобы удержаться, или спотыкается"
+        "Сломанная нога больше не держит: она на мгновение переносит вес на здоровую ногу и падает; с шиной либо при переломе малоберцовой кости или стопы стоит и хромает по тяжести травмы. При боли стоя бережёт раненую ногу и прижимает раненую руку к телу"
       ]
+    },
+    "notice": {
+      "de": "Neu: Kugeln bleiben stecken und treffen echte Organe, die Ragdoll spürt Kanten und Stufen, Pause mit Shift + T friert Schüsse ein, das Haus in echt. Android: alte App einmal deinstallieren.",
+      "en": "New: bullets lodge and hit real organs, the ragdoll feels edges and steps, Shift + T freezes shots mid-air, a real house. Android: uninstall the old app once first.",
+      "ru": "Новое: пули застревают и задевают настоящие органы, рэгдолл чувствует края и ступени, Shift + T замораживает выстрелы, настоящий дом. Android: сначала удалите старое приложение."
     }
   },
   "ultraUrl": "https://soma-bodylab.itch.io/soma/purchase?reward_id=27965",
