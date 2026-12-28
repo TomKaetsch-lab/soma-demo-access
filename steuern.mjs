@@ -155,7 +155,46 @@ function git(...args) {
   return execFileSync('git', args, { cwd: here, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim()
 }
 const gitError = (error) => String(error.stderr || error.message).trim().split('\n').slice(-3).join('\n')
-const pull = () => git('pull', '--ff-only', '-q')
+// Wie viele eigene Stände noch nicht auf GitHub sind (nach einem fetch).
+const unpushed = () => Number(git('rev-list', '--count', '@{u}..HEAD'))
+// Zwei Änderungen an derselben Datei zusammen: was hier geändert wurde, gilt; alles andere so, wie es auf GitHub steht. Die Tester je Name.
+export function combine(before, mine, theirs) {
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b)
+  const joined = { ...theirs }
+  for (const key of new Set([...Object.keys(before), ...Object.keys(mine)])) {
+    if (key === 'testers' || same(before[key], mine[key])) continue
+    if (key in mine) joined[key] = mine[key]
+    else delete joined[key]
+  }
+  const named = (data, name) => testersOf(data).find((tester) => sameName(tester.name, name))
+  const testers = testersOf(theirs).filter((tester) => !(named(before, tester.name) && !named(mine, tester.name)))
+    .map((tester) => { const own = named(mine, tester.name); return own && !same(own, named(before, tester.name)) ? own : tester })
+  for (const tester of testersOf(mine)) if (!named(before, tester.name) && !named({ testers }, tester.name)) testers.push(tester)
+  return { ...joined, testers }
+}
+// Holt den Stand von GitHub. Liegt hier noch etwas, das nicht drüben ist (der Push ging nicht durch), wird beides zusammengeführt.
+function pull() {
+  git('fetch', '-q')
+  if (!unpushed()) { git('merge', '--ff-only', '-q', '@{u}'); return }
+  if (!Number(git('rev-list', '--count', 'HEAD..@{u}'))) return
+  const read = (ref) => JSON.parse(git('show', `${ref}:access.json`))
+  const joined = combine(read(git('merge-base', 'HEAD', '@{u}')), read('HEAD'), read('@{u}'))
+  try { git('merge', '-q', '--no-commit', '--no-ff', '@{u}') } catch { /* beide haben access.json geändert: gleich gelöst */ }
+  writeFileSync(FILE, format(joined))
+  git('add', 'access.json')
+  const open = git('diff', '--name-only', '--diff-filter=U')
+  if (open) { git('merge', '--abort'); throw new Error(`Auf beiden Seiten geändert: ${open}`) }
+  git('commit', '-q', '--no-edit', '-m', 'Stand zusammengeführt')
+}
+// Zu GitHub; hat dort inzwischen jemand anders gespeichert (das Dashboard), erst dessen Stand holen.
+function push() {
+  for (let attempt = 1; ; attempt++) {
+    try { git('push', '-q'); return } catch (error) {
+      if (attempt >= 3) throw error
+      pull()
+    }
+  }
+}
 // Was gerade wirklich auf GitHub liegt (nach einem fetch), oder null.
 function onGitHub() {
   try {
@@ -175,7 +214,12 @@ function change(name, ...args) {
   }
   const data = readLocal()
   const result = actions[name](data, ...args)
-  if (result.error) { console.log(red(`\nNICHTS GEÄNDERT: ${result.error}`)); return false }
+  if (result.error) {
+    // Was hier schon so steht, ist vielleicht noch nicht drüben: dann jetzt.
+    if (!noGit && unpushed()) return arrived('Der Stand von diesem Rechner war noch nicht auf GitHub, jetzt nachgeschoben')
+    console.log(red(`\nNICHTS GEÄNDERT: ${result.error}`))
+    return false
+  }
   writeFileSync(FILE, format(data))
   if (result.key) {
     appendFileSync(KEYS, `${new Date().toISOString().slice(0, 10)}  ${args[0]}  ${result.key}${args[1] ? `  (bis ${args[1]})` : ''}\n`)
@@ -185,18 +229,25 @@ function change(name, ...args) {
   try {
     git('add', 'access.json')
     git('commit', '-q', '-m', result.commit)
-    git('push', '-q')
   } catch (error) {
-    console.log(red(`\nNUR AUF DIESEM RECHNER GESPEICHERT, nicht auf GitHub:\n${gitError(error)}\nIn VS Code „Sync“ drücken oder später „git push“.`))
+    console.log(red(`\nNUR AUF DIESEM RECHNER GESPEICHERT, nicht auf GitHub:\n${gitError(error)}`))
     return false
   }
-  // Nachsehen, ob es wirklich drüben ist (verglichen mit der Datei, wie sie geschrieben wurde).
-  const written = JSON.parse(format(data))
+  return arrived(result.commit, result)
+}
+
+// Schiebt zu GitHub und sieht nach, ob es wirklich drüben ist (verglichen mit der Datei, wie sie hier steht).
+function arrived(commit, result = {}) {
+  try { push() } catch (error) {
+    console.log(red(`\nNUR AUF DIESEM RECHNER GESPEICHERT, nicht auf GitHub:\n${gitError(error)}\nDie Demos sehen es noch nicht. Gleich noch einmal dasselbe wählen: es wird dann nachgeschoben.`))
+    return false
+  }
+  const written = readLocal()
   const remote = onGitHub()
   const still = (result.removed ?? []).filter((removed) => testersOf(remote ?? {}).some((tester) => tester.name === removed))
-  if (!remote) console.log(`${result.commit}. Gepusht, aber der Stand auf GitHub ließ sich nicht nachlesen.`)
+  if (!remote) console.log(`${commit}. Gepusht, aber der Stand auf GitHub ließ sich nicht nachlesen.`)
   else if (still.length || JSON.stringify(remote) !== JSON.stringify(written)) console.log(red(`\nACHTUNG: Auf GitHub steht etwas anderes${still.length ? ` (noch drin: ${still.join(', ')})` : ''}:\n${describe(remote)}`))
-  else console.log(green(`\n${result.commit}. Auf GitHub angekommen: ${short(remote)}`) + '\nDie Demos sehen es nach spätestens etwa 10 Minuten.')
+  else console.log(green(`\n${commit}. Auf GitHub angekommen: ${short(remote)}`) + '\nDie Demos sehen es nach spätestens etwa 10 Minuten.')
   return true
 }
 
@@ -261,7 +312,10 @@ async function menu() {
   const ask = { question: async (prompt) => (await input.question(prompt)) ?? '' }
   await status()
   for (;;) {
-    console.log(`\n${bold('Stand:')} ${short(readLocal())}`)
+    // Der Stand auf GitHub, den die Demos lesen; steht hier etwas anderes, ist es noch nicht drüben.
+    const remote = noGit ? null : onGitHub(), local = readLocal()
+    console.log(`\n${bold(remote || noGit ? 'Stand:' : 'Stand auf diesem Rechner (GitHub nicht erreichbar):')} ${short(remote ?? local)}`)
+    if (remote && JSON.stringify(remote) !== JSON.stringify(local) && unpushed()) console.log(red(`Auf diesem Rechner, noch nicht auf GitHub: ${short(local)}`))
     console.log('  1  Demo öffnen\n  2  Demo schließen (für alle, mit Meldung)\n  3  Tester hinzufügen\n  4  Tester entfernen\n  5  Enddatum für alle\n  6  Stand (auch was die Demos sehen)\n  7  Öffentlich: jeder spielt ohne Schlüssel (itch.io)\n  8  Nur Tester: mit Schlüssel\n  0  Beenden')
     const choice = await input.question('\nWahl: ')
     if (choice === null || choice === '0') break
