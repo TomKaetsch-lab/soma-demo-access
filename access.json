@@ -141,5 +141,14 @@
     "adult": 2.49,
     "vip": 6.99,
     "ultra": 19.99
-  }
+  },
+  "supporters": [
+    "Alxa",
+    "._indigo."
+  ],
+  "founders": [
+    "Jbsnickerdoodle",
+    "HOX"
+  ],
+  "namesComplete": true
 }
